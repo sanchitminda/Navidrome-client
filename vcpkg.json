@@ -1,0 +1,9 @@
+{
+  "name": "navplayer",
+  "version-string": "0.1.0",
+  "description": "Native Qt 6 / C++ Navidrome (Subsonic API) client.",
+  "builtin-baseline": "a4676fa5be1d5e94250745b4614d5d2a9034290b",
+  "dependencies": [
+    "kissfft"
+  ]
+}
